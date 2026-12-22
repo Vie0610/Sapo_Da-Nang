@@ -1,4 +1,4 @@
-# SAPO Geographic Coverage Đà Nẵng
+# SAPO Đà Nẵng
 
 Bản đồ tương tác chạy dưới dạng website tĩnh, phù hợp triển khai bằng GitHub Pages.
 
